@@ -1,0 +1,40 @@
+import { formatPlaytime } from '../lib/bf2-constants';
+
+export default function StatCategoryTable({ title, labels, data }) {
+  return (
+    <section className="bg-slate-900 border border-slate-800 rounded-lg p-6">
+      <h2 className="text-lg font-bold mb-4 text-amber-400">{title}</h2>
+      <div className="overflow-x-auto">
+        <table className="w-full text-left text-sm">
+          <thead>
+            <tr className="border-b border-slate-800 text-slate-400 text-xs uppercase">
+              <th className="py-2">Category</th>
+              <th className="py-2">Time</th>
+              <th className="py-2">Kills</th>
+              <th className="py-2">Deaths</th>
+              <th className="py-2">K/D</th>
+            </tr>
+          </thead>
+          <tbody className="divide-y divide-slate-800/60">
+            {labels.map((label, i) => {
+              const time = data[`time${i}`] || 0;
+              const kills = data[`kills${i}`] || 0;
+              const deaths = data[`deaths${i}`] || 0;
+              const kd = deaths > 0 ? (kills / deaths).toFixed(2) : kills.toFixed(2);
+
+              return (
+                <tr key={label} className="hover:bg-slate-800/30">
+                  <td className="py-2 font-medium text-slate-200">{label}</td>
+                  <td className="py-2 font-mono text-slate-400">{formatPlaytime(time)}</td>
+                  <td className="py-2 font-mono">{kills.toLocaleString()}</td>
+                  <td className="py-2 font-mono">{deaths.toLocaleString()}</td>
+                  <td className="py-2 font-mono">{kd}</td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  );
+}

@@ -1,0 +1,5 @@
+<svg xmlns="http://w3.org" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="12" fill="#0f172a"/>
+  <rect x="3" y="3" width="58" height="58" rx="9" fill="none" stroke="#f59e0b" stroke-width="4"/>
+  <text x="32" y="41" font-family="Arial, sans-serif" font-weight="900" font-size="24" fill="#f59e0b" text-anchor="middle">BF2</text>
+</svg>

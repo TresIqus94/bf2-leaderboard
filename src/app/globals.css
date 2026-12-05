@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+@theme {
+  /* Exact BF2s Clone Color-Picked Palette */
+  --color-slate-950: #1e1e1c; /* Dark charcoal outer page & alternating row background */
+  --color-slate-900: #4c5039; /* Signature BF2s olive-khaki card & table surface */
+  --color-slate-800: #12130f; /* Near-black top navbar, section headers & crisp borders */
+  --color-slate-700: #686d50; /* Lighter olive-khaki borders & hover highlights */
+  --color-slate-600: #383a2a; /* Disabled buttons & subtle dividers */
+  --color-slate-400: #c5ba84; /* Warm tan-gold subheaders & labels */
+  --color-slate-300: #e5e3d8; /* Light cream-gray secondary text */
+  --color-slate-200: #f2f1eb; /* Crisp off-white table row text */
+  --color-slate-100: #ffffff; /* Pure white headings & numbers */
+
+  /* Classic BF2s Tan-Gold Links & Progress Bar */
+  --color-amber-500: #a89c63; /* Khaki-gold buttons & rank progress bar fill */
+  --color-amber-400: #d6cb94; /* Warm tan-gold player links & active accents */
+}
+
+html,
+body {
+  background-color: #1e1e1c;
+  color: #f2f1eb;
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+/* Chill Vibez Network Header (matching Hub classes) */
+.site-header {
+  background-color: #12130f;
+  border-bottom: 1px solid #383a2a;
+  padding: 0.75rem 1.5rem;
+}
+
+@media (min-width: 1024px) {
+  .site-header {
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+  }
+}
+
+.header-inner {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.brand-logo {
+  font-size: 1.15rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  color: #ffffff;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.brand-logo:hover {
+  color: var(--accent-hover);
+}
+
+.brand-tag {
+  background-color: var(--bg-primary);
+  border: 1px solid #686d50;
+  color: var(--accent-primary);
+  font-size: 0.72rem;
+  padding: 0.15rem 0.45rem;
+  border-radius: 4px;
+}
+
+.quick-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.25rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.quick-nav a {
+  color: #c5ba84;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.quick-nav a:hover,
+.quick-nav a.active {
+  color: #ffffff;
+}
+
+.quick-nav a.active {
+  border-bottom: 2px solid #d6cb94;
+  padding-bottom: 2px;
+}

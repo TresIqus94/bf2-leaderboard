@@ -1,0 +1,16 @@
+export const WEAPON_UNLOCKS = [
+  { id: 11, y: 0, name: 'DAO-12', kit: 'Anti-Tank', tier: 'Tier 1' },
+  { id: 22, y: -32, name: 'G3A3', kit: 'Assault', tier: 'Tier 1' },
+  { id: 33, y: -64, name: 'Jackhammer (MK3A1)', kit: 'Engineer', tier: 'Tier 1' },
+  { id: 44, y: -96, name: 'L85A1', kit: 'Medic', tier: 'Tier 1' },
+  { id: 55, y: -128, name: 'G36C', kit: 'Special Forces', tier: 'Tier 1' },
+  { id: 66, y: -160, name: 'PKM', kit: 'Support', tier: 'Tier 1' },
+  { id: 77, y: -192, name: 'M95', kit: 'Sniper', tier: 'Tier 1' },
+  { id: 88, y: -224, name: 'F2000', kit: 'Assault', tier: 'Tier 2 (SF)' },
+  { id: 99, y: -256, name: 'MP7', kit: 'Engineer', tier: 'Tier 2 (SF)' },
+  { id: 111, y: -288, name: 'G36E', kit: 'Medic', tier: 'Tier 2 (SF)' },
+  { id: 222, y: -320, name: 'SCAR-L', kit: 'Special Forces', tier: 'Tier 2 (SF)' },
+  { id: 333, y: -352, name: 'MG36', kit: 'Support', tier: 'Tier 2 (SF)' },
+  { id: 444, y: -384, name: 'P90', kit: 'Anti-Tank', tier: 'Tier 2 (SF)' },
+  { id: 555, y: -416, name: 'L96A1', kit: 'Sniper', tier: 'Tier 2 (SF)' },
+];
