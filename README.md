@@ -1,11 +1,13 @@
 # bf2-leaderboard
 
-A modernized Battlefield 2 ranked soldier leaderboard and live server telemetry web application built with Next.js, Tailwind CSS, MySQL, and GameDig.
+A modernized, mobile-friendly Battlefield 2 ranked soldier leaderboard and live server telemetry web application built with Next.js, Tailwind CSS, MySQL, and GameDig.
+
+> **Project Background:** This leaderboard is a modern Next.js rewrite of the legacy PHP `bf2sclone` frontend from [startersclan/bf2stats (v2.9.4)](https://github.com/startersclan/bf2stats), redesigned with a responsive interface for both mobile and desktop users.
 
 ## Prerequisites
 
 - [Node.js](https://nodejs.org) (v20.9 or later recommended for Next.js 16)
-- [MySQL](https://mysql.com) or MariaDB database (shared with your BF2 ASP database)
+- [MySQL](https://mysql.com) or MariaDB database (shared with your `bf2stats` 2.9.4 database)
 - A running instance of `bf2-asp-service` (for unlock status integration)
 - [PM2](https://keymetrics.io) (Recommended for production process management)
 
@@ -39,7 +41,7 @@ DB_PASSWORD=yourpassword
 DB_NAME=bf2stats
 
 # Checks whether unlocks are set to All Unlocked, Earned, or Disabled via bf2-asp-service
-ASP_API_URL=http://127.0.0.1:3001/api/config/unlocks
+ASP_API_URL=http://127.0.0
 ```
 *(Note: If you changed `bf2-asp-service` to run on a different port or host, update `ASP_API_URL` to match.)*
 
