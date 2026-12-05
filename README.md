@@ -41,7 +41,7 @@ DB_PASSWORD=yourpassword
 DB_NAME=bf2stats
 
 # Checks whether unlocks are set to All Unlocked, Earned, or Disabled via bf2-asp-service
-ASP_API_URL=http://127.0.0
+ASP_API_URL=http://127.0.0.1:3001/api/config/unlocks
 ```
 *(Note: If you changed `bf2-asp-service` to run on a different port or host, update `ASP_API_URL` to match.)*
 
